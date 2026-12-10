@@ -1,0 +1,100 @@
+{
+  "start": "area",
+  "steps": 4,
+  "questions": {
+    "area": {
+      "title": "What brings you here?",
+      "subtitle": "Pick the space you want more of in your feed.",
+      "options": [
+        { "id": "area-tech", "label": "Tech & code", "hint": "Programming, AI, building things", "icon": "code", "next": "tech", "keywords": ["programming", "code", "software", "developer", "technology"] },
+        { "id": "area-money", "label": "Money & careers", "hint": "Jobs, budgeting, investing", "icon": "wallet", "next": "money", "keywords": ["money", "finance", "career", "investing", "job"] },
+        { "id": "area-games", "label": "Games", "hint": "PC, indie, Nintendo", "icon": "gamepad", "next": "games", "keywords": ["game", "gaming", "play"] },
+        { "id": "area-body", "label": "Health & food", "hint": "Training, cooking, eating well", "icon": "heart", "next": "body", "keywords": ["health", "fitness", "food", "cooking"] },
+        { "id": "area-mind", "label": "Mind & growth", "hint": "Habits, philosophy, books", "icon": "brain", "next": "mind", "keywords": ["mindset", "habit", "philosophy", "book", "learning"] },
+        { "id": "area-culture", "label": "Movies, space & more", "hint": "Film, astronomy, photography", "icon": "film", "next": "culture", "keywords": ["film", "space", "photography", "science"] }
+      ]
+    },
+    "tech": {
+      "title": "Which part of tech?",
+      "subtitle": "We'll lean into this topic.",
+      "options": [
+        { "id": "tech-python", "label": "Learning to code", "hint": "Python, first projects, errors", "icon": "terminal", "next": "level", "keywords": ["python", "beginner", "learn", "code", "tutorial", "error"] },
+        { "id": "tech-web", "label": "Websites & apps", "hint": "JavaScript, React, CSS", "icon": "globe", "next": "level", "keywords": ["javascript", "react", "css", "frontend", "web", "website"] },
+        { "id": "tech-ai", "label": "AI & machine learning", "hint": "Models, papers, data", "icon": "sparkles", "next": "level", "keywords": ["machine", "learning", "model", "neural", "data", "research"] },
+        { "id": "tech-dsa", "label": "Algorithms & interviews", "hint": "LeetCode, data structures", "icon": "puzzle", "next": "level", "keywords": ["algorithm", "leetcode", "interview", "dsa", "problem", "contest"] }
+      ]
+    },
+    "money": {
+      "title": "What about money?",
+      "subtitle": "Choose what matters most right now.",
+      "options": [
+        { "id": "money-career", "label": "Jobs & interviews", "hint": "Resumes, offers, switching", "icon": "briefcase", "next": "level", "keywords": ["career", "job", "interview", "resume", "salary", "offer"] },
+        { "id": "money-budget", "label": "Budgeting & saving", "hint": "Debt, emergency funds", "icon": "piggy", "next": "level", "keywords": ["budget", "saving", "debt", "expense", "emergency", "fund"] },
+        { "id": "money-invest", "label": "Investing", "hint": "Mutual funds, SIPs, stocks", "icon": "trending", "next": "level", "keywords": ["investing", "stock", "mutual", "fund", "sip", "tax", "index"] }
+      ]
+    },
+    "games": {
+      "title": "How do you play?",
+      "subtitle": "Your favourite way to game.",
+      "options": [
+        { "id": "games-pc", "label": "PC & hardware", "hint": "Builds, GPUs, Steam", "icon": "cpu", "next": "vibe", "keywords": ["gpu", "build", "hardware", "steam", "fps", "monitor"] },
+        { "id": "games-indie", "label": "Indie gems", "hint": "Small studios, pixel art", "icon": "gem", "next": "vibe", "keywords": ["indie", "pixel", "hidden", "gem", "solo", "developer"] },
+        { "id": "games-nintendo", "label": "Nintendo & handheld", "hint": "Switch, Zelda, Mario", "icon": "gamepad", "next": "vibe", "keywords": ["nintendo", "switch", "zelda", "mario", "handheld"] }
+      ]
+    },
+    "body": {
+      "title": "Pick your focus",
+      "subtitle": "What do you want help with?",
+      "options": [
+        { "id": "body-gym", "label": "Training", "hint": "Strength, running, routines", "icon": "dumbbell", "next": "vibe", "keywords": ["gym", "workout", "strength", "running", "lift", "routine"] },
+        { "id": "body-cook", "label": "Cooking", "hint": "Recipes and technique", "icon": "chef", "next": "vibe", "keywords": ["recipe", "cooking", "kitchen", "dinner", "technique", "sauce"] },
+        { "id": "body-cheap", "label": "Healthy on a budget", "hint": "Meal prep, cheap protein", "icon": "salad", "next": "vibe", "keywords": ["cheap", "healthy", "protein", "meal", "prep", "budget"] }
+      ]
+    },
+    "mind": {
+      "title": "What do you want to grow?",
+      "subtitle": "Choose one, you can retake anytime.",
+      "options": [
+        { "id": "mind-stoic", "label": "Philosophy & mindset", "hint": "Stoicism, discipline", "icon": "columns", "next": "level", "keywords": ["stoic", "philosophy", "discipline", "mindset", "marcus", "seneca"] },
+        { "id": "mind-focus", "label": "Focus & habits", "hint": "Productivity, ADHD tools", "icon": "target", "next": "level", "keywords": ["productivity", "habit", "focus", "time", "adhd", "routine"] },
+        { "id": "mind-books", "label": "Reading", "hint": "Find your next book", "icon": "book", "next": "level", "keywords": ["book", "reading", "novel", "fiction", "recommendation"] }
+      ]
+    },
+    "culture": {
+      "title": "What catches your eye?",
+      "subtitle": "Pick your favourite.",
+      "options": [
+        { "id": "culture-film", "label": "Movies & TV", "hint": "Trailers, reviews", "icon": "film", "next": "vibe", "keywords": ["movie", "film", "trailer", "review", "cinema", "director"] },
+        { "id": "culture-space", "label": "Space & science", "hint": "Rockets, planets, NASA, ISRO", "icon": "rocket", "next": "vibe", "keywords": ["space", "astronomy", "rocket", "nasa", "isro", "planet"] },
+        { "id": "culture-photo", "label": "Photography", "hint": "Cameras, editing", "icon": "camera", "next": "vibe", "keywords": ["photography", "camera", "lens", "editing", "photo"] }
+      ]
+    },
+    "level": {
+      "title": "Where are you right now?",
+      "subtitle": "So we match the depth of the conversation.",
+      "options": [
+        { "id": "level-new", "label": "Just starting", "hint": "Basic questions welcome", "icon": "seedling", "next": "style", "keywords": ["beginner", "start", "first", "learn", "help"] },
+        { "id": "level-mid", "label": "Getting the hang of it", "hint": "Tips to level up", "icon": "trending", "next": "style", "keywords": ["tip", "advice", "improve", "project"] },
+        { "id": "level-pro", "label": "Experienced", "hint": "Deep, advanced talk", "icon": "award", "next": "style", "keywords": ["advanced", "research", "senior", "deep", "discussion"] }
+      ]
+    },
+    "vibe": {
+      "title": "What do you enjoy most?",
+      "subtitle": "The kind of posts you stop scrolling for.",
+      "options": [
+        { "id": "vibe-news", "label": "News & releases", "hint": "Launches, updates, trailers", "icon": "news", "next": "style", "keywords": ["news", "release", "launch", "update", "announced", "trailer"] },
+        { "id": "vibe-show", "label": "Show & tell", "hint": "Builds, photos, creations", "icon": "image", "next": "style", "keywords": ["built", "made", "share", "photo", "project"] },
+        { "id": "vibe-recs", "label": "Recommendations", "hint": "Hidden gems, best picks", "icon": "star", "next": "style", "keywords": ["recommend", "suggestion", "best", "favorite", "hidden"] }
+      ]
+    },
+    "style": {
+      "title": "How do you like to take part?",
+      "subtitle": "Last one.",
+      "options": [
+        { "id": "style-ask", "label": "Asking questions", "hint": "Get answers fast", "icon": "help", "next": null, "keywords": ["help", "question", "advice"] },
+        { "id": "style-discuss", "label": "Deep discussions", "hint": "Opinions and debates", "icon": "message", "next": null, "keywords": ["discussion", "opinion", "thought", "debate"] },
+        { "id": "style-browse", "label": "Just browsing", "hint": "Best posts, no pressure", "icon": "eye", "next": null, "keywords": ["best", "popular", "top"] }
+      ]
+    }
+  }
+}
